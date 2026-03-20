@@ -6,4 +6,6 @@ export interface Account {
     lastName: string;
     gender: string;
     image: string;
+
+    accessToken: string;
 }

@@ -1,7 +1,6 @@
 import { apiClient } from '@/shared/api/http/instence-client'
 import type { AuthParams, AuthResponse } from '../dto/auth'
 import type { MeParams, MeResponse } from '../dto/me';
-import type { LogoutParams } from '../dto/logout';
 
 export const authApi = {
     login: ({
@@ -27,10 +26,9 @@ export const authApi = {
         });
     },
 
-    logout: ({ signal }: LogoutParams) => {
+    logout: () => {
         return apiClient.request({
             path: 'logout',
-            signal,
         });
     }
 }
